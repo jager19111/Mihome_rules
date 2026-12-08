@@ -41,6 +41,7 @@ payload:
   # ---- Roblox ----
   - +.docs.rw
   - +.api.spotify.com
+  - +.accounts.spotify.com
   # ---- Apple переводчик ----  
   - +.sequoia.apple.com
   
