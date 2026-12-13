@@ -44,7 +44,8 @@ payload:
   - +.accounts.spotify.com
   # ---- Apple переводчик ----  
   - +.sequoia.apple.com
-  
+  # ---- Roborock ----
+  - +.roborock.com
     # ---- Балансиры для просмотра фильмов ----  
   - +.aport-as.allarknow.online
   - +.api.luxembd.ws
